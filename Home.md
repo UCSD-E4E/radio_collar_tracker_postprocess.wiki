@@ -1,7 +1,8 @@
 Welcome to the radio_collar_tracker wiki!
 
-Pages:
+Contents:
  - [montreal_doppler_3v2](https://github.com/UCSD-E4E/radio_collar_tracker/wiki/montreal_doppler_3v2), an existing radio direction finding pseudo-doppler kit
+ - [references](https://github.com/UCSD-E4E/radio_collar_tracker/wiki/references)
 
 
 Abstract used for the 2013 Summer Research Conference, which provides a pretty good overview of the current system:
