@@ -1,0 +1,1 @@
+ - [http://www.qsl.net/ve2emm/pic-projects/doppler3/doppler3-e.html](http://www.qsl.net/ve2emm/pic-projects/doppler3/doppler3-e.html): Montreal Doppler 3V2 source page
