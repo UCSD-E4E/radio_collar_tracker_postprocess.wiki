@@ -11,10 +11,4 @@ GNURadio
  - [http://www.opendigitalradio.org/index.php/Simple_FM_transmitter_using_gnuradio](http://www.opendigitalradio.org/index.php/Simple_FM_transmitter_using_gnuradio)
 
 Quadcopter
- - [http://forums.openpilot.org/topic/23216-triq-450-concept-fpv-frame/](http://forums.openpilot.org/topic/23216-triq-450-concept-fpv-frame/): TRIQ 450 uadcopter frame design
-
-
-
-
-
-
+ - [http://forums.openpilot.org/topic/23216-triq-450-concept-fpv-frame/](http://forums.openpilot.org/topic/23216-triq-450-concept-fpv-frame/): TRIQ 450 quadcopter frame design
