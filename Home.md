@@ -1,4 +1,4 @@
-## Airborne Wildlife Radio Collar Tracker // UCSD, Engineers for Exploration
+### Airborne Wildlife Radio Collar Tracker // UCSD, Engineers for Exploration
 
 The Airborne Wildlife Radio Collar Tracker is part of the UCSD Engineers for Exploration research group. The primary researchers for this project have been:
  - Spring Quarter, 2013: Eric Lo (UCSD, '14) and Bryan Ritoper (UCSD)
