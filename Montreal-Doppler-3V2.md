@@ -1,2 +1,4 @@
-This is a pseudo-doppler radio direction finder produced by VE2EMM of the amateur radio community. The schematic, parts list (there were some edits) and pictures are located here: <[http://www.qsl.net/ve2emm/pic-projects/doppler3/doppler3-e.html](http://www.qsl.net/ve2emm/pic-projects/doppler3/doppler3-e.html)>
+This is a pseudo-doppler radio direction finder produced by VE2EMM of the amateur radio community. The schematic, parts list (there were some edits) and build details are located here: <[http://www.qsl.net/ve2emm/pic-projects/doppler3/doppler3-e.html](http://www.qsl.net/ve2emm/pic-projects/doppler3/doppler3-e.html)>
+
+
 
