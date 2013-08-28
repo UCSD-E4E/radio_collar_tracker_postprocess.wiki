@@ -1,3 +1,6 @@
+This work was completed as part of the Engineers for Exploration REU Summer Program. The primary contributor this summer was Lauren Nishizaki (Harvey Mudd College, '14), with assistance from Eric Lo (UCSD, '14).
+
+Summary of Achievements
  - A 4-antenna array was designed, built, and tested.
  - A DE2i-150 (Altera FPGA and Intel processor) board was programmed to allow antenna spinning at different frequencies (changed by toggling 8 switches), and to provide an 8-bit counter for driving the mux for switched-capacitive filtering.
  - Data was collected for both spinning and non-spinning antenna situations.
