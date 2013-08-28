@@ -17,3 +17,8 @@ This work was completed as part of the Engineers for Exploration REU Summer Prog
  - [Assembly of Montreal Doppler 3V2](https://github.com/UCSD-E4E/radio_collar_tracker/wiki/Summer-2013:-Montreal-Doppler-3V2)
  - [Future Work](https://github.com/UCSD-E4E/radio_collar_tracker/wiki/Summer-2013:-Future-Work)
  - [Reference Material](https://github.com/UCSD-E4E/radio_collar_tracker/wiki/Summer-2013:-Reference-Material)
+
+
+### Project Overview
+
+To be added here
