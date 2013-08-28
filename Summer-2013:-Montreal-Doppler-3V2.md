@@ -1,4 +1,4 @@
-*[Return to Summer 2013 home page](https://github.com/UCSD-E4E/radio_collar_tracker/wiki/E4E-REU:-Summer-2013)*
+*[Return to Summer 2013 home page](https://github.com/UCSD-E4E/radio_collar_tracker/wiki/Radio-Collar-Tracker:-Summer-2013)*
 
 The Montreal Doppler 3V2 is a pseudo-doppler radio direction finder designed by VE2EMM of the amateur radio community. The schematic, parts list (there were some edits) and build details are located at [Montreal Doppler 3V2](http://www.qsl.net/ve2emm/pic-projects/doppler3/doppler3-e.html)
 
