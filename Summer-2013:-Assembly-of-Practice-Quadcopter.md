@@ -1,3 +1,5 @@
+*[Return to Summer 2013 home page](https://github.com/UCSD-E4E/radio_collar_tracker/wiki/E4E-REU:-Summer-2013)*
+
 The practice quadcopter design was taken from [http://forums.openpilot.org/topic/23216-triq-450-concept-fpv-frame/](http://forums.openpilot.org/topic/23216-triq-450-concept-fpv-frame/). The design was modified to have #4-40 hardware standoffs, and the arms were extended so the distance between circularly adjacent propellers was 13.94" and 13.05" to support clearance for 10" propellers (rather than the 9" propellers in the design).
 
 **[insert picture of finished quadcopter]**
