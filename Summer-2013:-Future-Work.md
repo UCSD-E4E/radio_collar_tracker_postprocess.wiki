@@ -1,3 +1,5 @@
+*[Return to Summer 2013 home page](https://github.com/UCSD-E4E/radio_collar_tracker/wiki/E4E-REU:-Summer-2013)*
+
 ### Montreal Doppler
 
  - R55 (resistor #55) needs to be replaced with a 680kOhm resistor.
