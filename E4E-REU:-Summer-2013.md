@@ -1,0 +1,5 @@
+ - An array of four antennas was designed, built, and tested.
+ - A DE2 (FPGA) board was programmed to allow antenna spinning at different frequencies (changed by toggling 8 switches), and to provide an 8-bit counter for driving the mux for switched-capacitive filtering.
+ - Data was collected for both spinning and non-spinning antenna situations.
+ - An existing quadcopter frame design was modified, manufactured, and assembled out of fiberglass. The quadcopter will be used for flight practice; another quadcopter (to be built) will be mounted with the antenna array.
+ - The Montreal Doppler 3V2, a product of the amateur radio community, was purchased and assembled.
