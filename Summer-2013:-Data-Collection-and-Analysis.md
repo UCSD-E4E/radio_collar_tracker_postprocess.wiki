@@ -33,25 +33,25 @@ The National Instruments box contained an 8-bit digitizer (NI PXIe-5186, 5GHz, 1
 
 Eventually, all data analysis in this project will occur on a microcontroller or in hardware (such as switched capacitor filters and integrated chips. However, for ease of testing purposes, this summer all data was processed using Matlab. This processing included several distinct sections:
 
-**Data Import**
+### Data Import
 
 In order to read the data files output by the various testing devices, the data files were opened and any meaningful information was extracted. In order to reduce the amount of time users spent personalizing the same main function for different file types, several helper functions were written to identify the type of file being opened, and to determine what information stored within was important.
 
-**Frequency Analysis**
+### Frequency Analysis
 
 In order to show that there the rotating antenna array produced a receiver output with a significant frequency content that matched the doppler shift, the Finite Fourier Transform (FFT) was performed on the raw receiver output.
 
-**Bandpass Filtering**
+### Bandpass Filtering
 
 In order to simulate a series of switched capacitor bandpass filters of decreasing frequency width, a series of bandpass filters were designed. By changing an array of numbers in the main Matlab function, the number and order of filters, and the frequency width of the bandpasses can be varied.
 
-**Zero-Crossings**
+### Zero-Crossings
 
 In order to determine the phase shift between the filtered signal and one of the pulse trains used to rotate the antennas, the zero-crossings of the two signals were compared. This was accomplished by counting the number of samples between each zero-crossing in the filtered signal and the most recently occurring zero-crossing in the pulse train. The ratio of that number and the length of the pulse train period was used to determine the ratio of some number of degrees to 360, or the total number of degrees in one full rotation. The calculated number of degrees was then determined to be the phase shift, or zero-crossing angle, for that data point.
 
 The average of the zero-crossing angles was calculated in order to determine whether a correlation existed between the angle of approach of the transmitted signal and the phase shift. This was accomplished by taking the average of all zero-crossings for a sample several times, each time with the minimum value of the samples set at a different position. All data points that fell below that minimum were increased by 360 degrees. The average and standard deviation of the data was calculated for each situation, and the average that corresponded to the situation with the smallest standard deviation was deemed to be the most accurate representation of the data set's true average. In this way, the problems associated with performing statistical analysis on cyclical data (recall that 360 degrees is the same as 0 degrees) were avoided and the true mean of the data was determined.
 
-**Data Visualization**
+### Data Visualization
 
 After each of these stages, graphs of the data output were produced using Matlab's plot functionality. These plots were then saved as .fig files, or Matlab editable figures, in order to preserve the ability to edit figure characteristics. All figures were also exported as .png images to remove the need to open Matlab to view results; this was accomplished using Oliver Woodford's [export_fig](http://www.mathworks.com/matlabcentral/fileexchange/23629-exportfig) function family.
 
