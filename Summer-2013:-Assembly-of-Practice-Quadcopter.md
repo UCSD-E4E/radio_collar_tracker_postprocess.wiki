@@ -16,10 +16,24 @@ These values were set in Mastercam X6 while generating G-code for the gantry rou
 
 The tool used for drilling all the #4-40 clearance holes was actually a #30 HSS drill bit, but setting the tool diameter to 1/8" in Mastercam was a close approximation.
 
-Feed rate: 12.224 // Spindle speed: 6112 // FPT: 0.001 // SFM: 200.0 // Plunge rate: 100.0 // Retract rate: 100.0
+Variable | Value
+:---:|:---:
+Feed rate | 12.224
+Spindle speed | 6112
+FPT | 0.001 
+SFM | 200.0 
+Plunge rate | 100.0
+Retract rate | 100.0
 
 **1/16 STRAIGHT BIT**
 
 The tool used for plunging and milling outlines was a 1/16" [solid carbide burr cutter](http://d2n4wb9orp1vta.cloudfront.net/resources/images/cdn/cms/Solid%20Carbide%20Burr%20Cutter.jpg), as discussed [here](http://www.mmsonline.com/articles/tool-selection-for-composites).
 
-Feed rate: 24.448 // Spindle speed: 12224 // FPT: 0.001 // SFM: 200.0 // Plunge rate: 12.0 // Retract rate: 50.0
+Variable | Value
+:---:|:---:
+Feed rate | 24.448
+Spindle speed | 12224 
+FPT | 0.001 
+SFM | 200.0
+Plunge rate | 12.0
+Retract rate | 50.0
