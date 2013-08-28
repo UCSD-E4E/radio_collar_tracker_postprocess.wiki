@@ -7,6 +7,7 @@ This work was completed as part of the Engineers for Exploration REU Summer Prog
  - An existing fiberglass [quadcopter](https://github.com/UCSD-E4E/radio_collar_tracker/wiki/Summer-2013:-Assembly-of-Practice-Quadcopter) frame design, TRIQ 450, was modified, manufactured, and assembled. The quadcopter will be used for flight practice; another quadcopter (to be built) will be mounted with the antenna array.
  - The [Montreal Doppler 3V2](https://github.com/UCSD-E4E/radio_collar_tracker/wiki/Summer-2013:-Montreal-Doppler-3V2), a product of the amateur radio community, was purchased and assembled.
  - The project was presented at the [2013 UCSD Summer Research Conference](http://srcucsd.wordpress.com/2012/05/03/2012-conference/) ([conference program](http://srcucsd.files.wordpress.com/2013/08/complete_program.pdf))
+ - Areas for [future work](https://github.com/UCSD-E4E/radio_collar_tracker/wiki/Summer-2013:-Future-Work) were identified.
 
 
 [List of Resources](https://github.com/UCSD-E4E/radio_collar_tracker/wiki/Summer-2013:-Reference-Material)
