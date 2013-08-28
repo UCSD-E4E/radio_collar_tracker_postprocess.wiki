@@ -2,8 +2,8 @@ This work was completed as part of the Engineers for Exploration REU Summer Prog
 
 ### Summary of Achievements
  - A 4-antenna array was designed, built, and tested.
- - A DE2i-150 (Altera FPGA and Intel processor) board was programmed to allow antenna spinning at different frequencies (changed by toggling 8 switches), and to provide an 8-bit counter for driving the mux for switched-capacitive filtering.
- - Data was collected for both spinning and non-spinning antenna situations.
+ - A DE2i-150 (Altera FPGA and Intel processor) board was programmed to allow [antenna rotations](https://github.com/UCSD-E4E/radio_collar_tracker/wiki/Summer-2013:-Data-Collection-and-Analysis#antenna-driver) at user-specified frequencies, and to provide an 8-bit counter for driving the mux to control switched-capacitive filtering.
+ - [Data](https://github.com/UCSD-E4E/radio_collar_tracker/wiki/Summer-2013:-Data-Collection-and-Analysis) was collected for both spinning and non-spinning antenna situations.
  - An existing fiberglass [quadcopter](https://github.com/UCSD-E4E/radio_collar_tracker/wiki/Practice-Quadcopter:-Assembly) frame design, TRIQ 450, was modified, manufactured, and assembled. The quadcopter will be used for flight practice; another quadcopter (to be built) will be mounted with the antenna array.
  - The [Montreal Doppler 3V2](https://github.com/UCSD-E4E/radio_collar_tracker/wiki/Montreal-Doppler-3V2), a product of the amateur radio community, was purchased and assembled.
  - The project was presented at the [2013 UCSD Summer Research Conference](http://srcucsd.wordpress.com/2012/05/03/2012-conference/) ([conference program](http://srcucsd.files.wordpress.com/2013/08/complete_program.pdf))
