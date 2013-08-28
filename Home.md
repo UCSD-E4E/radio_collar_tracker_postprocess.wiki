@@ -1,14 +1,8 @@
 ### Airborne Wildlife Radio Collar Tracker // UCSD, Engineers for Exploration
 
-The Airborne Wildlife Radio Collar Tracker is part of the UCSD Engineers for Exploration research group. The primary contributors to this project have been:
- - Spring Quarter, 2013: Eric Lo (UCSD, '14) and Bryan Ritoper (UCSD)
+The Airborne Wildlife Radio Collar Tracker is part of the UCSD [Engineers for Exploration](http://e4e.ucsd.edu/) research group. The primary contributors to this project have been:
+ - [Spring Quarter, 2013](http://e4e.ucsd.edu/wordpress/?page_id=96): Eric Lo (UCSD, '14) and Bryan Ritoper (UCSD)
  - [Summer REU, 2013](https://github.com/UCSD-E4E/radio_collar_tracker/wiki/E4E-REU:-Summer-2013): Lauren Nishizaki (Harvey Mudd College, '14) and Eric Lo
-
-Wiki Contents:
- - [E4E REU: Summer 2013](https://github.com/UCSD-E4E/radio_collar_tracker/wiki/E4E-REU:-Summer-2013)
- - [Montreal Doppler 3V2](https://github.com/UCSD-E4E/radio_collar_tracker/wiki/montreal_doppler_3v2), an existing radio direction finding pseudo-doppler kit
- - [References](https://github.com/UCSD-E4E/radio_collar_tracker/wiki/references)
-
 
 Abstract used for the 2013 Summer Research Conference, which provides a pretty good overview of the current system:
 
