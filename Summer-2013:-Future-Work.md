@@ -1,4 +1,4 @@
-*[Return to Summer 2013 home page](https://github.com/UCSD-E4E/radio_collar_tracker/wiki/E4E-REU:-Summer-2013)*
+*[Return to Summer 2013 home page](https://github.com/UCSD-E4E/radio_collar_tracker/wiki/Radio-Collar-Tracker:-Summer-2013)*
 
 ### Montreal Doppler
 
