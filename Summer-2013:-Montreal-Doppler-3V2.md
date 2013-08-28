@@ -8,6 +8,8 @@ The final version of the kit that was assembled featured an acrylic case and a 3
 
 **[insert image of back view]**
 
+<img src="https://dl-web.dropbox.com/get/Camera%20Uploads/2013-08-27%2015.13.55.jpg?w=AAA8GoEx19OlS1mjD0M9XbmP1e0mhpWCWFv-BakbUmKLww" alt="back view of Montreal Doppler" width="200"> 
+
 ### Build Notes
 
  - The case can be completely disassembled from the PCB, since the wires connected to all components on the front acrylic panel are attached to the board using header pins and female connectors. Even the LCD can be completely disconnected.
