@@ -15,3 +15,4 @@
 
 ### Quadcopter
  - [http://forums.openpilot.org/topic/23216-triq-450-concept-fpv-frame/](http://forums.openpilot.org/topic/23216-triq-450-concept-fpv-frame/): TRIQ 450 quadcopter frame design
+ - [http://www.mmsonline.com/articles/tool-selection-for-composites](http://www.mmsonline.com/articles/tool-selection-for-composites): Information on tools to cut composites
