@@ -1,8 +1,8 @@
 ### Airborne Wildlife Radio Collar Tracker // UCSD, Engineers for Exploration
 
-The Airborne Wildlife Radio Collar Tracker is part of the UCSD Engineers for Exploration research group. The primary researchers for this project have been:
+The Airborne Wildlife Radio Collar Tracker is part of the UCSD Engineers for Exploration research group. The primary contributors to this project have been:
  - Spring Quarter, 2013: Eric Lo (UCSD, '14) and Bryan Ritoper (UCSD)
- - Summer REU, 2013: Lauren Nishizaki (Harvey Mudd College, '14) and Eric Lo
+ - [Summer REU, 2013](https://github.com/UCSD-E4E/radio_collar_tracker/wiki/E4E-REU:-Summer-2013): Lauren Nishizaki (Harvey Mudd College, '14) and Eric Lo
 
 Wiki Contents:
  - [E4E REU: Summer 2013](https://github.com/UCSD-E4E/radio_collar_tracker/wiki/E4E-REU:-Summer-2013)
