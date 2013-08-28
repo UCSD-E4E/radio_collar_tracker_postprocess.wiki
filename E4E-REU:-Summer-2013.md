@@ -1,3 +1,5 @@
+*[Return to wiki home page](https://github.com/UCSD-E4E/radio_collar_tracker/wiki)*
+
 This work was completed as part of the Engineers for Exploration REU Summer Program. The primary contributor this summer was Lauren Nishizaki (Harvey Mudd College, '14), with assistance from Eric Lo (UCSD, '14).
 
 ### Summary of Achievements
