@@ -41,8 +41,6 @@ In order to read the data files output by the various testing devices, the data 
 
 In order to show that there the rotating antenna array produced a receiver output with a significant frequency content that matched the doppler shift, the Finite Fourier Transform (FFT) was performed on the raw receiver output.
 
-**[insert graph of raw signal and FFT plot]**
-
 **Bandpass Filtering**
 
 In order to simulate a series of switched capacitor bandpass filters of decreasing frequency width, a series of bandpass filters were designed. By changing an array of numbers in the main Matlab function, the number and order of filters, and the frequency width of the bandpasses can be varied.
@@ -62,7 +60,17 @@ All figures attempt to name the analysis techniques that were used to derive the
 
 # Results
 
-A correlation between the angle of approach of the transmitting signal and the calculated phase shift have not yet been realized, as shown in the following screenshot. This data set was collected using a constant transmitted signal produced by GNURadio.
+When the antennas were rotating, a visible frequency peak at the doppler shift frequency was observed; using the pseudo doppler method is a viable method for determining angle of approach.
+
+**[insert graph of raw signal and FFT plot]**
+
+After neglecting the initial discrepancies due to signal filtering, the phase shift can be calculated for different collections of data. The phase shift is relatively constant when the data was collected from a GNURadio defined transmission. However, the phase shifts for the radio collar transmission show substantially less correlation.
+
+**[insert zero-crossing plot for GNURadio transmission]**
+
+**[insert zero-crossing plot for radio collar transmission]**
+
+A correlation between the angle of approach of the transmitting signal and the calculated phase shift has not yet been realized, as shown in the following screenshot. This data set was collected using a constant transmitted signal produced by GNURadio.
 
 **[insert screenshot comparisons of zero-crossing plots]**
 
