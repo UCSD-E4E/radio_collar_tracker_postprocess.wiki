@@ -5,8 +5,9 @@ The Airborne Wildlife Radio Collar Tracker is part of the UCSD Engineers for Exp
  - Summer REU, 2013: Lauren Nishizaki (Harvey Mudd College, '14) and Eric Lo
 
 Wiki Contents:
- - [montreal_doppler_3v2](https://github.com/UCSD-E4E/radio_collar_tracker/wiki/montreal_doppler_3v2), an existing radio direction finding pseudo-doppler kit
- - [references](https://github.com/UCSD-E4E/radio_collar_tracker/wiki/references)
+ - [E4E REU: Summer 2013](https://github.com/UCSD-E4E/radio_collar_tracker/wiki/E4E-REU:-Summer-2013)
+ - [Montreal Doppler 3V2](https://github.com/UCSD-E4E/radio_collar_tracker/wiki/montreal_doppler_3v2), an existing radio direction finding pseudo-doppler kit
+ - [References](https://github.com/UCSD-E4E/radio_collar_tracker/wiki/references)
 
 
 Abstract used for the 2013 Summer Research Conference, which provides a pretty good overview of the current system:
