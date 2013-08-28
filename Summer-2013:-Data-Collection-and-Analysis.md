@@ -8,6 +8,20 @@ Data was collected using both the ***[199.__Hz]*** Holohil radio collar transmit
 
 A GNURadio function that was included in the program install, ***[insert name of function]***, was slightly edited before being used to transmit a constant frequency signal using a specified frequency modulation.
 
+### Antenna Driver
+
+An FPGA was used to turn on successive antennas in the array at a reliable frequency. The particular FPGA that was used was an Altera Cyclone IV GX (EP4CGX150DF31C7) that was part of the DEV2i-150 board. To simulate rotating a single antenna in a circle, a 25% pulse train was sent to each antenna, where each antenna driving signal is phase shifted by 90 degrees relative the signals sent to its neighbors.
+
+**[insert oscilloscope image of antenna pulses]**
+
+The rotation frequency can be changed by toggling the positions of switches 10 through 17. Multiplying the binary value of the eight switches by 100Hz gives the rotation frequency to within less than 1Hz. Any discrepancy is due to division rounding errors. Changing the positions of switches 1 through 3 allows the user to change a number of different output characteristics:
+
+ - whether the antenna array is rotating at the designated frequency or whether only one antenna is on
+ - whether all antennas are turned on
+ - whether the antennas are assumed to be active low or active high by inverting all signals
+
+
+
 ### Data Collection
 
 Data was collected using a variety of tools. Initially, the National Instruments box in SeaLab was used to collect data, but because the setup was immobile, a Tektronix oscilloscope was used when collecting data from the SDR signal.
