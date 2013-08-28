@@ -8,7 +8,7 @@ Pseudo-Doppler
 
 GNURadio
  - [http://code.ettus.com/redmine/ettus/projects/uhd/wiki/GNURadio_Windows](http://code.ettus.com/redmine/ettus/projects/uhd/wiki/GNURadio_Windows): GNURadio installation
- - [http://www.opendigitalradio.org/index.php/Simple_FM_transmitter_using_gnuradio](http://www.opendigitalradio.org/index.php/Simple_FM_transmitter_using_gnuradio)
+ - [http://www.opendigitalradio.org/index.php/Simple_FM_transmitter_using_gnuradio](http://www.opendigitalradio.org/index.php/Simple_FM_transmitter_using_gnuradio): designing a simple FM transmitter
 
 Quadcopter
  - [http://forums.openpilot.org/topic/23216-triq-450-concept-fpv-frame/](http://forums.openpilot.org/topic/23216-triq-450-concept-fpv-frame/): TRIQ 450 quadcopter frame design
