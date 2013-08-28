@@ -1,5 +1,3 @@
-Many sections of the radio collar tracker project have room for immediate improvement:
-
 ### Montreal Doppler
 
  - R55 (resistor #55) needs to be replaced with a 680kOhm resistor.
