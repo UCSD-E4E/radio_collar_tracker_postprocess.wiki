@@ -2,13 +2,9 @@ The Montreal Doppler 3V2 is a pseudo-doppler radio direction finder designed by 
 
 The final version of the kit that was assembled featured an acrylic case and a 3.5mm audio output jack.
 
-**[insert image of top view]**
-
-**[insert image of side/angled view]**
-
-**[insert image of back view]**
-
-<img src="https://dl-web.dropbox.com/get/Camera%20Uploads/2013-08-27%2015.13.55.jpg?w=AAA8GoEx19OlS1mjD0M9XbmP1e0mhpWCWFv-BakbUmKLww" alt="back view of Montreal Doppler" width="200"> 
+<a href="https://dl-web.dropbox.com/get/UCSD%20REU/GithubWikiPhotos/2013-08-27%2015.12.32.jpg?w=AACu0CuVh1gVGEMNv_O4dM88m6efOFJyWZawOvPUfnKJbg"><img src="https://dl-web.dropbox.com/get/UCSD%20REU/GithubWikiPhotos/2013-08-27%2015.12.32.jpg?w=AACu0CuVh1gVGEMNv_O4dM88m6efOFJyWZawOvPUfnKJbg" alt="front view of Montreal Doppler" title="front view of Montreal Doppler" width="200"> 
+<a href="https://dl-web.dropbox.com/get/UCSD%20REU/GithubWikiPhotos/2013-08-27%2015.13.15.jpg?w=AAAXbm4MD2xB3fUlqTBZe08CXkb4JDJBjLLkLt__e0m6FQ"><img src="https://dl-web.dropbox.com/get/UCSD%20REU/GithubWikiPhotos/2013-08-27%2015.13.15.jpg?w=AAAXbm4MD2xB3fUlqTBZe08CXkb4JDJBjLLkLt__e0m6FQ" alt="side view of Montreal Doppler" title="side view of Montreal Doppler" height="270"> 
+<a href="https://dl-web.dropbox.com/get/UCSD%20REU/GithubWikiPhotos/2013-08-27%2015.13.55.jpg?w=AACoFu82eUIO0xAXDNoV9RqfslQmJZt1WbFRFKL1CKULZw"><img src="https://dl-web.dropbox.com/get/UCSD%20REU/GithubWikiPhotos/2013-08-27%2015.13.55.jpg?w=AACoFu82eUIO0xAXDNoV9RqfslQmJZt1WbFRFKL1CKULZw" alt="back view of Montreal Doppler" title="back view of Montreal Doppler" width="200"> 
 
 ### Build Notes
 
