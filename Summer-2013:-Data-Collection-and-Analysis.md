@@ -9,11 +9,11 @@ Jump to sections:
 
 ### Radio Transmission
 
-Data was collected using both the ***[199.__Hz]*** Holohil radio collar transmitter and a constant software-defined radio (SDR) transmitter. Initial analysis of the radio collar source showed that the signal was incredibly hard to characterize, since it varied in length and shape depending on exactly how the receiver was tuned. To remove a major source of uncertainty when debugging the system, GNURadio was used to create an SDR signal with a constant content frequency, that was frequency modulated using the same carrier frequency of the radio collar transmitters.
+Data was collected using both the 219MHz Holohil radio collar transmitter and a constant software-defined radio (SDR) transmitter. Initial analysis of the radio collar source showed that the signal was incredibly hard to characterize, since it varied in length and shape depending on exactly how the receiver was tuned. To remove a major source of uncertainty when debugging the system, GNURadio was used to create an SDR signal with a constant content frequency, that was frequency modulated using the same carrier frequency of the radio collar transmitters.
 
 **[insert comparison graph of different radio collar transmitter signals]**
 
-A GNURadio function that was included in the program install, ***[insert name of function]***, was slightly edited before being used to transmit a constant frequency signal using a specified frequency modulation.
+One of the GNURadio functions included in the program install was slightly edited before being used to transmit a constant frequency signal using a specified frequency modulation.
 
 ### Antenna Driver
 
@@ -81,4 +81,4 @@ A correlation between the angle of approach of the transmitting signal and the c
 
 **[insert screenshot comparisons of zero-crossing plots]**
 
-Each column of plots shows the zero-crossing for **[three or four]** different data sets taken with the antenna in the exact same position. Each successive column shows the results with the antenna array rotated by 90 degrees relative to the transmitting antenna. The expected results would show each column having the same average phase shift, and adjacent columns have average phase shifts that were off by 90 degrees from their neighbors. Although no statistical analysis has been performed yet to test the linearity of the angle of approach versus the average phase shift, the lack of visual correlation in the above plot does not look promising. 
+Each column of plots shows the zero-crossing for three different data sets taken with the antenna in the exact same position. Each successive column shows the results with the antenna array rotated by 90 degrees relative to the transmitting antenna. The expected results would show each column having the same average phase shift, and adjacent columns have average phase shifts that were off by 90 degrees from their neighbors. Although no statistical analysis has been performed yet to test the linearity of the angle of approach versus the average phase shift, the lack of visual correlation in the above plot does not look promising. 
