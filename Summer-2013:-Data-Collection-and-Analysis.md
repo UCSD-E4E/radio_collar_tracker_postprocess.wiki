@@ -11,7 +11,7 @@ Jump to sections:
 
 Data was collected using both the 219MHz Holohil radio collar transmitter and a constant software-defined radio (SDR) transmitter. Initial analysis of the radio collar source showed that the signal was incredibly hard to characterize, since it varied in length and shape depending on exactly how the receiver was tuned. To remove a major source of uncertainty when debugging the system, GNURadio was used to create an SDR signal with a constant content frequency, that was frequency modulated using the same carrier frequency of the radio collar transmitters.
 
-**[insert comparison graph of different radio collar transmitter signals]**
+<a href="https://raw.github.com/UCSD-E4E/radio_collar_tracker/master/wikiPhotos/dataCollection_radioCollarRaw.png"><img src="https://raw.github.com/UCSD-E4E/radio_collar_tracker/master/wikiPhotos/dataCollection_radioCollarRaw.png" alt="comparison of different radio collar transmitter signals" title="comparison of different radio collar transmitter signals" height="400">
 
 One of the GNURadio functions included in the program install was slightly edited before being used to transmit a constant frequency signal using a specified frequency modulation.
 
@@ -19,9 +19,11 @@ One of the GNURadio functions included in the program install was slightly edite
 
 An FPGA was used to turn on successive antennas in the array at a reliable frequency. The particular FPGA that was used was an Altera Cyclone IV GX (EP4CGX150DF31C7) that was part of the DEV2i-150 board. To simulate rotating a single antenna in a circle, a 25% pulse train was sent to each antenna, where each antenna driving signal is phase shifted by 90 degrees relative the signals sent to its neighbors.
 
-**[insert oscilloscope image of antenna pulses]**
+<a href="https://raw.github.com/UCSD-E4E/radio_collar_tracker/master/wikiPhotos/dataCollection_antPulse.png"><img src="https://raw.github.com/UCSD-E4E/radio_collar_tracker/master/wikiPhotos/dataCollection_antPulse.png" alt="oscilloscope image of two adjacent signals used to drive the antenna rotations" title="oscilloscope image of two adjacent signals used to drive the antenna rotations">
 
-The rotation frequency can be changed by toggling the positions of switches 10 through 17. Multiplying the binary value of the eight switches by 100Hz gives the rotation frequency to within less than 1Hz. Any discrepancy is due to division rounding errors. Changing the positions of switches 1 through 3 allows the user to change a number of different output characteristics:
+<a href="https://raw.github.com/UCSD-E4E/radio_collar_tracker/master/wikiPhotos/dataCollection_fpgaSwitches.jpg"><img src="https://raw.github.com/UCSD-E4E/radio_collar_tracker/master/wikiPhotos/dataCollection_fpgaSwitches.jpg" alt="FPGA" title="FPGA" height=500>
+
+The rotation frequency can be changed by toggling the positions of switches 10 through 17, as shown in the above image. Multiplying the binary value of the eight switches by 100Hz gives the rotation frequency to within less than 1Hz. Any discrepancy is due to division rounding errors. Changing the positions of switches 1 through 3 allows the user to change a number of different output characteristics:
 
  - whether the antenna array is rotating at the designated frequency or whether only one antenna is on
  - whether all antennas are turned on
@@ -67,18 +69,38 @@ All figures attempt to name the analysis techniques that were used to derive the
 
 # Results
 
+### Signal Generated Using GNURadio
+
 When the antennas were rotating, a visible frequency peak at the doppler shift frequency was observed; using the pseudo doppler method is a viable method for determining angle of approach.
 
-**[insert graph of raw signal and FFT plot]**
+<a href="https://raw.github.com/UCSD-E4E/radio_collar_tracker/master/wikiPhotos/dataCollection_rawSignalWithFFT.png"><img src="https://raw.github.com/UCSD-E4E/radio_collar_tracker/master/wikiPhotos/dataCollection_rawSignalWithFFT.png" alt="Raw data and frequency content of signal generated using GNURadio" title="raw data and frequency content of signal generated using GNURadio: the square pulse is shown in green, and the received signal is shown in blue" height=400>
 
-After neglecting the initial discrepancies due to signal filtering, the phase shift can be calculated for different collections of data. The phase shift is relatively constant when the data was collected from a GNURadio defined transmission. However, the phase shifts for the radio collar transmission show substantially less correlation.
+After neglecting the initial data point discrepancies due to signal filtering, the phase shift can be calculated for different collections of data. The phase shift is relatively constant when the data was collected from a GNURadio defined transmission.
 
-**[insert zero-crossing plot for GNURadio transmission]**
+<a href="https://raw.github.com/UCSD-E4E/radio_collar_tracker/master/wikiPhotos/dataCollection_zcGNURadio.png"><img src="https://raw.github.com/UCSD-E4E/radio_collar_tracker/master/wikiPhotos/dataCollection_zcGNURadio.png" alt="zero crossing plot for GNURadio transmission" title="zero crossing plot for GNURadio transmission" height=400>
 
-**[insert zero-crossing plot for radio collar transmission]**
+However, a correlation between the angle of approach of the transmitting signal and the calculated phase shift has not yet been realized, as shown in the following screenshot. This data set was collected using a constant transmitted signal produced by GNURadio.
 
-A correlation between the angle of approach of the transmitting signal and the calculated phase shift has not yet been realized, as shown in the following screenshot. This data set was collected using a constant transmitted signal produced by GNURadio.
+<a href="https://raw.github.com/UCSD-E4E/radio_collar_tracker/master/wikiPhotos/dataCollection_zcComparison.PNG"><img src="https://raw.github.com/UCSD-E4E/radio_collar_tracker/master/wikiPhotos/dataCollection_zcComparison.PNG" alt="comparison between different zero crossing plots" title="comparison between different zero crossing plots" height=400>
 
-**[insert screenshot comparisons of zero-crossing plots]**
+Each column of plots shows the zero-crossing for three different data sets taken with the antenna in the exact same position. Each successive column shows the results with the antenna array rotated by 90 degrees relative to the transmitting antenna. The expected results would show each column having the same average phase shift, and adjacent columns have average phase shifts that were off by 90 degrees from their neighbors. Although no statistical analysis has been performed yet to test the linearity of the angle of approach versus the average phase shift, the lack of visual correlation in the above plot does not look promising.
 
-Each column of plots shows the zero-crossing for three different data sets taken with the antenna in the exact same position. Each successive column shows the results with the antenna array rotated by 90 degrees relative to the transmitting antenna. The expected results would show each column having the same average phase shift, and adjacent columns have average phase shifts that were off by 90 degrees from their neighbors. Although no statistical analysis has been performed yet to test the linearity of the angle of approach versus the average phase shift, the lack of visual correlation in the above plot does not look promising. 
+
+### Signal Generated Using the Holohill Radio Collar Transmitter
+
+The signal output by the radio collar transmitter varies greatly depending on how the receiver is tuned and whether there is any RF noise in the environment, as shown at the top of the page. 
+
+Frequency analysis (FFT analysis and a series of bandpass filters of different widths, all centered around the doppler frequency) was performed for one of the signals. This signal can be divided into several different sections. Frequency analysis of the different sections reveal that the noisiest portion of the signal contains the doppler frequency with the largest amplitude. The doppler frequency can be isolated using successive bandpass filters of width 12Hz and 0.5Hz.
+
+<a href="https://raw.github.com/UCSD-E4E/radio_collar_tracker/master/wikiPhotos/dataCollection_radioCollarFreqSummary.png"><img src="https://raw.github.com/UCSD-E4E/radio_collar_tracker/master/wikiPhotos/dataCollection_radioCollarFreqSummary.png" alt="LEFT: frequency content after successive bandpass filters; RIGHT: raw signal" title="LEFT: frequency content of the different sections; RIGHT: raw signal" width=800>
+
+<a href="https://raw.github.com/UCSD-E4E/radio_collar_tracker/master/wikiPhotos/dataCollection_radioCollarFreqFilt1.png"><img src="https://raw.github.com/UCSD-E4E/radio_collar_tracker/master/wikiPhotos/dataCollection_radioCollarFreqFilt1.png" alt="LEFT: successive bandpass filtering performed on the entire signal minus the tail; RIGHT: successive bandpass filtering performed on the entire signal" title="LEFT: successive bandpass filtering performed on the entire signal minus the tail; RIGHT: successive bandpass filtering performed on the entire signal" width=800>
+
+<a href="https://raw.github.com/UCSD-E4E/radio_collar_tracker/master/wikiPhotos/dataCollection_radioCollarFreqFilt2.png"><img src="https://raw.github.com/UCSD-E4E/radio_collar_tracker/master/wikiPhotos/dataCollection_radioCollarFreqFilt2.png" alt="LEFT: successive bandpass filtering performed on the noisiest portion of the signal; RIGHT: successive bandpass filtering performed on the both the noisiest portion of the signal and the tail end" title="LEFT: successive bandpass filtering performed on the noisiest portion of the signal; RIGHT: successive bandpass filtering performed on the both the noisiest portion of the signal and the tail end" width=800>
+
+The phase shifts for the radio collar transmission show substantially less correlation than for the GNURadio transmission. Some pulse samples contain a linear trend for a portion of the signal, and some contain no visible correlation.
+
+<a href="https://raw.github.com/UCSD-E4E/radio_collar_tracker/master/wikiPhotos/dataCollection_zcRadioCollar1.png"><img src="https://raw.github.com/UCSD-E4E/radio_collar_tracker/master/wikiPhotos/dataCollection_zcRadioCollar1.png" alt="zero crossing plot of filtered data; note the absence of a trend" title="zero crossing plot of filtered data; note the absence of a trend" height=400>
+
+<a href="https://raw.github.com/UCSD-E4E/radio_collar_tracker/master/wikiPhotos/dataCollection_zcRadioCollar2.png"><img src="https://raw.github.com/UCSD-E4E/radio_collar_tracker/master/wikiPhotos/dataCollection_zcRadioCollar2.png" alt="zero crossing plot of filtered data; note the linear trend" title="zero crossing plot of filtered data; note the linear trend" height=400>
+ 
