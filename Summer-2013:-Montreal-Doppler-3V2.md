@@ -4,9 +4,9 @@ The Montreal Doppler 3V2 is a pseudo-doppler radio direction finder designed by 
 
 The final version of the kit that was assembled featured an acrylic case and a 3.5mm audio output jack.
 
-<a href="https://dl-web.dropbox.com/get/UCSD%20REU/GithubWikiPhotos/2013-08-27%2015.12.32.jpg?w=AACu0CuVh1gVGEMNv_O4dM88m6efOFJyWZawOvPUfnKJbg"><img src="https://dl-web.dropbox.com/get/UCSD%20REU/GithubWikiPhotos/2013-08-27%2015.12.32.jpg?w=AACu0CuVh1gVGEMNv_O4dM88m6efOFJyWZawOvPUfnKJbg" alt="front view of Montreal Doppler" title="front view of Montreal Doppler" height="280"> 
-<a href="https://dl-web.dropbox.com/get/UCSD%20REU/GithubWikiPhotos/2013-08-27%2015.13.15.jpg?w=AAAXbm4MD2xB3fUlqTBZe08CXkb4JDJBjLLkLt__e0m6FQ"><img src="https://dl-web.dropbox.com/get/UCSD%20REU/GithubWikiPhotos/2013-08-27%2015.13.15.jpg?w=AAAXbm4MD2xB3fUlqTBZe08CXkb4JDJBjLLkLt__e0m6FQ" alt="side view of Montreal Doppler" title="side view of Montreal Doppler" height="280"> 
-<a href="https://dl-web.dropbox.com/get/UCSD%20REU/GithubWikiPhotos/2013-08-27%2015.13.55.jpg?w=AACoFu82eUIO0xAXDNoV9RqfslQmJZt1WbFRFKL1CKULZw"><img src="https://dl-web.dropbox.com/get/UCSD%20REU/GithubWikiPhotos/2013-08-27%2015.13.55.jpg?w=AACoFu82eUIO0xAXDNoV9RqfslQmJZt1WbFRFKL1CKULZw" alt="back view of Montreal Doppler" title="back view of Montreal Doppler" height="280"> 
+<a href="https://raw.github.com/UCSD-E4E/radio_collar_tracker/master/wikiPhotos/montrealDoppler_front.jpg"><img src="https://raw.github.com/UCSD-E4E/radio_collar_tracker/master/wikiPhotos/montrealDoppler_front.jpg" alt="front view of Montreal Doppler" title="front view of Montreal Doppler" height="280"> 
+<a href="https://raw.github.com/UCSD-E4E/radio_collar_tracker/master/wikiPhotos/montrealDoppler_side.jpg"><img src="https://raw.github.com/UCSD-E4E/radio_collar_tracker/master/wikiPhotos/montrealDoppler_side.jpg" alt="side view of Montreal Doppler" title="side view of Montreal Doppler" height="280"> 
+<a href="https://raw.github.com/UCSD-E4E/radio_collar_tracker/master/wikiPhotos/montrealDoppler_back.jpg"><img src="https://raw.github.com/UCSD-E4E/radio_collar_tracker/master/wikiPhotos/montrealDoppler_back.jpg" alt="back view of Montreal Doppler" title="back view of Montreal Doppler" height="280"> 
 
 ### Build Notes
 
