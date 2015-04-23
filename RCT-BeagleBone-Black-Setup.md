@@ -42,7 +42,7 @@ edit `/etc/rc.local` and add:
 Check that automount works
 
     sudo reboot
-    cd /media
+    cd /media/RAW_DATA
     ls
 
     git clone https://github.com/UCSD-E4E/radio_collar_tracker
