@@ -57,4 +57,5 @@ Check that automount works
     make
     chmod u+x run
 
-
+#Notes
+To ensure that the USB SDR enumerates, reboot the BeagleBone Black after inserting the dongle.
