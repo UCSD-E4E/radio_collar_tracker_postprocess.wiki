@@ -59,3 +59,6 @@ Check that automount works
 
 #Notes
 To ensure that the USB SDR enumerates, reboot the BeagleBone Black after inserting the dongle.
+
+# Setting up the SD Card
+Format the SD card as a FAT32 volume.  Copy the contents of the rct folder to the root directory of the volume.
