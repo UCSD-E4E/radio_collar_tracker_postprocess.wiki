@@ -8,7 +8,7 @@ Execute the following bash commands:
     sudo apt-get clean
     sudo reboot
     sudo apt-get autoremove
-    sudo apt-get install build-essentials cpufrequtils sysfsutils gtk+-2.0 libgtk2.0-dev libcairo2-dev git cmake libusb-1.0-0-dev lightdm
+    sudo apt-get install build-essential cpufrequtils sysfsutils gtk+-2.0 libgtk2.0-dev libcairo2-dev git cmake libusb-1.0-0-dev lightdm
     sudo reboot
 
 Edit `/etc/init.d/cpufrequtils` and change the line with `GOVERNOR` to read `GOVERNOR="performance"`
